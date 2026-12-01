@@ -236,7 +236,7 @@ jobs:
       # the cap, and num_turns isn't what Claude Code caps: #90's run succeeded after 183 turns under a cap of 150.
       # CLAUDE_CODE_DISABLE_BACKGROUND_TASKS takes run_in_background off the Bash and Agent tools: a headless run
       # ends when the agent ends its turn, so a build or sub-agent left running in the background was lost.
-      - uses: anthropics/claude-code-action@f3b070c88125d33dbae5653df5f143101d4ea9dc # v1.0.276
+      - uses: anthropics/claude-code-action@4411a9e9b0283becf4b924f7bce360fd7756c78c # v1.0.290
         id: claude
         timeout-minutes: 55
         env:
