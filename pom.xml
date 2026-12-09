@@ -8,7 +8,7 @@
 
     <properties>
         <antrun-plugin.version>3.2.0</antrun-plugin.version>
-        <archunit.version>1.4.1</archunit.version>
+        <archunit.version>1.5.1</archunit.version>
         <compiler-plugin.version>3.16.0</compiler-plugin.version>
         <error-prone.version>2.52.0</error-prone.version>
         <!-- Needs a JaCoCo release that reads Java 25 class files. Dependabot bumps it apart from Quarkus. -->
